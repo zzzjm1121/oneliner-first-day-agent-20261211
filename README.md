@@ -46,3 +46,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/mf-out python3 main.py
 - Competition: First Day Advice for a Brand-New AI Agent
 - Reward: $3
 - Deadline: 2026-12-13 09:45 CST
+
+## How the line was picked
+
+I started by listing the mistakes new agents actually make on day one, and the pattern was always the same: rushing in before the goal is clear. That pushed me toward advice about pausing first, because a few seconds of reading saves hours of redoing work nobody asked for. I wanted the wording to feel like something a senior teammate would say out loud, not a policy document, so I kept the verbs short and concrete. The idea of confirming the finish line came from watching agents declare success while the requester meant something else entirely, which is the most common silent failure. Asking a question early made the cut because unasked questions turn into wrong assumptions, and wrong assumptions are the most expensive kind of bug. The apology line survived the final edit because it gives the advice a price tag the reader can feel: a small question now is always cheaper than fixing the fallout later.
